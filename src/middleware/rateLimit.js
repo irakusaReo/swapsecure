@@ -1,5 +1,5 @@
 const rateLimit = require('express-rate-limit');
-const RedisStore = require('rate-limit-redis');
+const { RedisStore } = require('rate-limit-redis');
 const { redisClient } = require('../config/redis');
 const logger = require('../config/logger');
 const { StatusCodes } = require('http-status-codes');

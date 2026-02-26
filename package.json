@@ -48,6 +48,7 @@
     "winston-daily-rotate-file": "^4.7.1",
     "morgan": "^1.10.0",
     "axios": "^1.6.2",
+    "aws-sdk": "^2.1504.0",
     "ethers": "^6.9.0",
     "web3": "^4.3.0",
     "uuid": "^9.0.1",

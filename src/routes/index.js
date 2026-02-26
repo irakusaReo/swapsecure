@@ -7,6 +7,7 @@ const simSwapRoutes = require('./simSwap.routes');
 const agentRoutes = require('./agent.routes');
 const auditRoutes = require('./audit.routes');
 const webhookRoutes = require('./webhook.routes');
+const healthRoutes = require('./health.routes');
 
 // API version prefix
 const API_VERSION = process.env.API_VERSION || 'v1';
@@ -17,6 +18,7 @@ router.use(`/${API_VERSION}/sim-swap`, simSwapRoutes);
 router.use(`/${API_VERSION}/agent`, agentRoutes);
 router.use(`/${API_VERSION}/audit`, auditRoutes);
 router.use(`/${API_VERSION}/webhooks`, webhookRoutes);
+router.use(`/${API_VERSION}`, healthRoutes);
 
 // API root endpoint
 router.get(`/${API_VERSION}`, (req, res) => {
